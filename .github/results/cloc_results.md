@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=0.16 s (1233.8 files/s, 257742.1 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=0.10 s (1908.5 files/s, 398684.8 lines/s)
 --- | ---
 
 Language|files|blank|comment|code
