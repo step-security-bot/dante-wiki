@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 0.159528017044067,
+  "elapsed_seconds"    : 0.0963578224182129,
   "n_files"            : 199,
   "n_lines"            : 41518,
-  "files_per_second"   : 1247.42978498272,
-  "lines_per_second"   : 260255.225190515},
+  "files_per_second"   : 2065.21894129465,
+  "lines_per_second"   : 430873.165852621},
 "PHP" :{
   "nFiles": 64,
   "blank": 3725,
